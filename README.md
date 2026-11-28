@@ -2,9 +2,13 @@
 
 一个 Material 3 风格的课程表管理应用，支持从教务系统课表截图导入课程、AI 视觉识别、周次切换、待办管理和本地持久化。
 
-## 下载
+## 扫码下载 Android App
 
-Android 安装包见 [Releases](https://github.com/yeningjie/finalapp/releases)。
+<img src="qrcode-apk.png" width="240" alt="扫码下载校园学习助手 APK">
+
+手机扫码下载；微信扫码可能拦截 APK，请改用手机系统浏览器扫码，安装时允许“未知来源”。
+
+直接下载：[CampusStudyAssistant-v1.0.0.apk](CampusStudyAssistant-v1.0.0.apk)
 
 ## 功能
 
