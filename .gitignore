@@ -1,0 +1,11 @@
+.tmp/
+.screenshots/
+.trae-html-share-packages/
+release/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/keystore.properties
+android/*.jks
+android/*.keystore
