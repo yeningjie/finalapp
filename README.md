@@ -8,7 +8,7 @@
 
 手机扫码下载；微信扫码可能拦截 APK，请改用手机系统浏览器扫码，安装时允许“未知来源”。
 
-直接下载：[CampusStudyAssistant-v1.0.0.apk](CampusStudyAssistant-v1.0.0.apk)
+直接下载：[CampusStudyAssistant-v1.0.1.apk](CampusStudyAssistant-v1.0.1.apk)
 
 ## 功能
 
